@@ -1,0 +1,10 @@
+{
+  "motorOn": false,
+  "autoMode": false,
+  "triggerLevel": 30,
+  "buzzerEnabled": false,
+  "buzzerIntensity": 64,
+  "bypass": false,
+  "timerValue": 20,
+  "timerEnabled": true
+}
